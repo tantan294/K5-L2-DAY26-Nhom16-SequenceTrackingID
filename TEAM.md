@@ -16,7 +16,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 |   2 | ...    | ...  | ...   | 3–7          | Giữ guideline |
 |   3 | ...    | ...  | ...   | 7–11         | Giữ sổ ID |
 |   4 | ...    | ...  | ...   | 11–16        | QC |
-|   5 | ...    | ...  | ...   | 16–24        | Kiểm hướng & kích thước, viết báo cáo |
+|   5 | Bùi Sỹ Tùng | 2A202603323 | 352963368+BuffDarkAI@users.noreply.github.com | 16–24        | Kiểm hướng & kích thước, viết báo cáo |
 
 ## Cá nhân
 
@@ -33,3 +33,9 @@ Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 - **STT & khúc phụ trách:** ...
 - **Vai trò & phần việc cụ thể:** ...
 - **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### BuiSyTung-2A202603323
+
+- **STT & khúc phụ trách:** 5, frame 16–24
+- **Vai trò & phần việc cụ thể:** Kiểm hướng & kích thước, viết báo cáo
+- **Bằng chứng:** `nop_bai/p1/goc/5.json`, `nop_bai/p1/5.json`
