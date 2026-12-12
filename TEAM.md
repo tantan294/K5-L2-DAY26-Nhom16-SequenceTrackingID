@@ -23,16 +23,16 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
 
 ```text
-report/team/<MSSV>_<HoTen>.md
+report/team/MSSV_HoTen.md
 ```
 
 Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 
-### <HoVaTen>-<MSSV>
+### BuiThanhTan
 
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- **STT & khúc phụ trách:** 1, frame 0–3
+- **Vai trò & phần việc cụ thể:** Trưởng nhóm: quản lý repo, `TEAM.md`, ghép tệp (`tools/ghep.py`), tự kiểm và nộp Phase 1
+- **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p1/1.json`, `nop_bai/p1/nhom.json`
 
 ### BuiSyTung-2A202603323
 
