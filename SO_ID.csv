@@ -14,3 +14,5 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 13,Car,xe do ben trai (x~24 y~6.1),0,3,1
 14,Car,xe phia truoc xa dang tien gan (x~41->38.6 y~3.4),0,3,1
 15,Van,van giua duong phia truoc (x~27-28 y~0.3),0,3,1
+16,Car,xe do ben trai xa (x~31.7 y~6.2),12,16,4
+17,Cyclist,nguoi di xe dap ben trai (x~17.3->16.3 y~3.7->3.9),12,13,4
